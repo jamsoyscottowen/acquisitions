@@ -1,0 +1,31 @@
+@baseUrl = http://localhost:3000
+
+GET {{baseUrl}}
+
+###
+GET {{baseUrl}}/health
+
+###
+GET {{baseUrl}}/api
+
+###
+POST {{baseUrl}}/api/auth/sign-up
+Content-Type: application/json
+
+{
+    "name": "Heri Utomo",
+    "email": "rivan_baladewa@yahoo.co.id",
+    "password": "1234567"
+}
+
+###
+POST {{baseUrl}}/api/auth/sign-in
+Content-Type: application/json
+
+{
+    "email": "rivan_baladewa@yahoo.co.id",
+    "password": "1234567"
+}
+
+###
+POST {{baseUrl}}/api/auth/sign-out
